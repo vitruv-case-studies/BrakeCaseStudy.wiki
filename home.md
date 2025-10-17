@@ -1,7 +1,7 @@
 # Case Studies
 
 
-## How to contribute?
+## Documentation
 
 ### How to document Meta-models?
 
@@ -9,5 +9,5 @@
 
 ### How to document the Consistency Perservation Rules
 
-## Adding a new Version
+## Building a new Version
 
