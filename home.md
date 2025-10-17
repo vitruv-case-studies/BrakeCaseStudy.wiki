@@ -1,7 +1,7 @@
 # Case Studies
-1. Version: Meta-models: CAD, Brake Specification, Simulation 
-2. Version: Meta-models: CAD, Brake Specification, Simulation, SimuLink
-3. Version: Meta-models: CAD, Brake Specification, Simulation, SimuLink, AutoSAR
+1. %"Version 1": Meta-models: CAD, Brake Specification, Simulation 
+2. %"Version 2": Meta-models: CAD, Brake Specification, Simulation, SimuLink 
+3. %"Version 3": Meta-models: CAD, Brake Specification, Simulation, SimuLink, AutoSAR 
 4. Tbd.
 
 
