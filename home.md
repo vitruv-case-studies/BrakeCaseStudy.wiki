@@ -18,7 +18,7 @@ Using these mechanisms, results in EAnnotations being generated automatically, w
 2. Using the graphical editor Eclipse editor for meta-models
    ![documentation_ecore_graphical](/uploads/28cd52641b5e47c093122a21854045e9/documentation_ecore_graphical.png)
 3. Using the Eclipse tree editor
-   ![EcoreTree](/uploads/a681bf156d6835142df9b2c1b866964d/EcoreTree.png)
+   ![image](uploads/aaadf6bc2b45038065e70d5abef91b16/image.png)
 
 ### How to document Semantic Overlap in Natural Language
 
