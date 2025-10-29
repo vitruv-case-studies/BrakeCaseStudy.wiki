@@ -5,13 +5,21 @@
 4. Tbd.
 
 
-## Documentation
+# Documentation
 
-### How to document Meta-models?
+## How to document Meta-models?
 
-#### Documentation Template
+### Documentation Template
+#### Description
+ Describe the most important information about the meta model element and what it model.
+#### Attributes
+ Describe the attributes of the element, as well as references
 
-#### Where to document? 
+#### Constraints
+Further constraints not modeled in the meta-model, which are important for later consistency specification
+
+
+### Where to document? 
 Using these mechanisms, results in EAnnotations being generated automatically, when the metamodel source code is generated. Therefore, the documentation is consistent in metamodels AND the code.
 
 1. Directly document the models in the XMI file.
@@ -21,9 +29,9 @@ Using these mechanisms, results in EAnnotations being generated automatically, w
    ![image](uploads/aaadf6bc2b45038065e70d5abef91b16/image.png)
    ![image](uploads/318133ea125d740912cb62b38c195094/image.png)
 
-### How to document Semantic Overlap in Natural Language
+## How to document Semantic Overlap in Natural Language
 
-### How to document the Consistency Perservation Rules
+## How to document the Consistency Perservation Rules
 
 ## Building a new Version
 
