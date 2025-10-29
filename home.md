@@ -8,6 +8,10 @@
 ## Documentation
 
 ### How to document Meta-models?
+
+#### Documentation Template
+
+#### Where to document? 
 Using these mechanisms, results in EAnnotations being generated automatically, when the metamodel source code is generated. Therefore, the documentation is consistent in metamodels AND the code.
 
 1. Directly document the models in the XMI file.
