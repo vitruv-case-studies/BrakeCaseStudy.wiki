@@ -16,7 +16,7 @@ The overlaps described here are derived from analyzing the [Brake System reposit
 | `BrakeHose` | `Namespace` | A `BrakeHose` is described by a `Namespace`. |
 | `BrakeCalipher` | `Namespace` | A `BrakeCalipher` is described by a `Namespace`. |
 | `ABSSensor` | `Namespace` | A`ABSSensor` is described by a `Namespace`. |
-| `EAttributes` of `BrakeComponents` with `EInt` attribute type | `NumericParameter` | Instead of adding metaattributes to `Namespaces` in the CAD metamodel, we add `Parameters` to the CAD models. See [[Semantic-Overlaps-Brake-System-CAD#overlaps-between-cadparameters-and-brakecomponents-attributes]] |
+| `EAttributes` of `BrakeComponents` with `EInt` attribute type | `NumericParameter` | Instead of adding metaattributes to `Namespaces` in the CAD metamodel, we add `Parameters` to the CAD models. See [here](#overlaps-between-cadparameters-and-brakecomponents-attributes) |
 | `EAttributes` of `BrakeComponents` with `EInt` attribute type | `StringParameter` | Instead of adding metaattributes to `Namespaces` in the CAD metamodel, we add `Parameters` to the CAD models. |
 | `EAttributes` of `BrakeComponents` with `EBoolean` attribute type | `BooleanParameter` | Instead of adding metaattributes to `Namespaces` in the CAD metamodel, we add `Parameters` to the CAD models. |
 
