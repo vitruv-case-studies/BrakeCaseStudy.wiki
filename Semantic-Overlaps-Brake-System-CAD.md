@@ -1,24 +1,22 @@
 ---
 title: Semantic Overlaps Brake System/CAD
 ---
-On this page, we describe semantic overlaps between the pairs of metamodels in the V-SUMM for a brake system.
-
-## Brake System/CAD
+On this page, we describe semantic overlaps between the brake system product specification metamodel, and the CAD metamodel.
 
 The overlaps described here are derived from analyzing the [Brake System repository](https://github.com/Yabbies/BrakesystemCaseStudy.git).
 
 ### Overlaps between CAD parameters and attributes of BrakeComponents
 
-Each (meta)attribute of a `BrakeComponent` can be mapped to a `CAD::Parameter` by applying the following schema
+Each (meta)attribute of a `BrakeComponent` maps to a `CAD::Parameter` by applying the following schema:
 
 #### 1. Typing
 
-Dependent on the `eAttributeType` of an `EAttribute` in a `BrakeComponent`, we can determine the appropriate `Parameter`:
+Depending on the `eAttributeType` of an `EAttribute` in a `BrakeComponent`, we can determine the appropriate `Parameter`:
 
 | `eAttributeType` | `Parameter` |
 |------------------|-------------|
 | `EString` | `StringParameter` |
-| `EInt` | `NumberParameter` |
+| `EInt` | `NumericParameter` |
 | `EBoolean` | `BooleanParameter` |
 
 #### 2. Names
@@ -58,15 +56,59 @@ There is a 1-to-1 correspondence between `Brakesystem`s and CAD `Model`s.
 | OEM_number | StringParameter("OEM Number") |
 | fittingPosition | StringParameter("Fitting Position") |
 
-### BrakeDisc and CAD::NameSpace
+### BrakeDisk and CAD::NameSpace
 
-| `BrakeDisc` | `CAD::Parameter` (Type, Name\[, Unit\]) |
+- There is a 1-to-1 correspondence between each `BrakeDisc` and a CAD `Namespace`.
+
+| `BrakeDisk` | `CAD::Parameter` (Type, Name\[, Unit\]) |
 |-------------|-----------------------------------------|
 | diameterInMM | NumericParameter("Diameter", Unit.MM) |
-| rimHoleNumber | NumericParmeter("Rim Hole Number", Unit.Count) |
+| centeringDiameterInMM | NumericParameter("Centering Parameter", Unit.MM) |
+| rimHoleNumber | NumericParameter("Rim Hole Number", Unit.Count) |
 | holeArrangementNumber | NumericParameter("Hole Arrangement Number") |
-| boltHoleCirlceInMM | NumericParameter("Bolt Hole Circle", Unit.MM) |
-| brakeDiskThicknessInMM | NumericParameter("Brake Disk Thickness", Unit.MM)  |
+| boltHoleCircleInMM | NumericParameter("Bolt Hole Circle", Unit.MM) |
+| brakeDiskThicknessInMM | NumericParameter("Brake Disk Thickness", Unit.MM) |
 | mimimumThicknessInMM | NumericParameter("Minimum Thickness", Unit.MM) |
 | ventillated | BooleanParameter("Ventillated") |
+
+### BrakeCalipher and CAD::NameSpace
+
+- There is a 1-to-1 correspondence between each `BrakeCalipher` and a CAD `Namespace`.
+
+| `BrakeCalipher` | `CAD::Parameter` (Type, Name\[, Unit\]) |
+|-----------------|-----------------------------------------|
+| pistionDiameterInMM | NumericParameter("Piston Diameter", Unit.MM) |
+| brakeDiskThicknessInMM | NumericParameter("Brake Disk Thickness", Unit.MM) |
+
+### BrakePad and CAD::NameSpace
+
+- There is a 1-to-1 correspondence between each `BrakePad` and a CAD `Namespace`.
+
+| `BrakePad` | `CAD::Parameter` (Type, Name\[, Unit\]) |
+|------------|-----------------------------------------|
+| heightInMM | NumericParameter("Height", Unit.MM) |
+| widthInMM | NumericParameter("Width", Unit.MM) |
+| thicknessInMM | NumericParameter("Thickness", Unit.MM) |
+| wearWarning | BooleanParameter("Wear Warning") |
+
+### BrakeHose and CAD::NameSpace
+
+- There is a 1-to-1 correspondence between each `BrakeHose` and a CAD `Namespace`.
+
+| `BrakeHose` | `CAD::Parameter` (Type, Name\[, Unit\]) |
+|-------------|-----------------------------------------|
+| threadSize1 | StringParameter("Thread 1", Unit.MM) |
+| threadSize2 | StringParameter("Thread 2", Unit.MM) |
+| lengthInMM | NumericParameter("Length", Unit.MM) |
+
+### ABSSensor and CAD::NameSpace
+
+- There is a 1-to-1 correspondence between each `ABSSensor` and a CAD `Namespace`.
+
+| **`ABSSensor`** | `CAD::Parameter` (Type, Name\[, Unit\]) |
+|-----------------|-----------------------------------------|
+| sensorType | StringParameter("Sensor Type", Unit.MM) |
+| fittingDepth | NumericParameter("Fitting Depth", Unit.MM) |
+| numberOfPins | NumericParameter("Number of Pins", Unit.MM) |
+| lengthInMM | NumericParameter("Length", Unit.MM) |
 
