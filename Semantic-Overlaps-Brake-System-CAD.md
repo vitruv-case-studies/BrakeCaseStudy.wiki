@@ -1,6 +1,7 @@
 ---
 title: Semantic Overlaps Brake System/CAD
 ---
+
 On this page, we describe semantic overlaps between the brake system product specification metamodel, and the CAD metamodel.
 
 The overlaps described here are derived from analyzing the [Brake System repository](https://github.com/Yabbies/BrakesystemCaseStudy.git).
@@ -9,13 +10,13 @@ The overlaps described here are derived from analyzing the [Brake System reposit
 
 | `Brakesystem` Metaelement | `CAD` Metaelement | Description |
 |---------------------------|-------------------|-------------|
-| `Brakesystem` | `Model` | As all components of a brake system are contained in a `BrakeSystem`, all elements in the CAD drawing are contained in the `Model`. |
-| `BrakeComponent` | `Namespace` | Each `Namespace` and its attributes describe one `BrakeComponent` |
-| `BrakeDisk` | `Namespace` | As `Namespace` cannot be refined further, a `BrakeDisk` is described by a `Namespace`. |
-| `BrakePad` | `Namespace` | A `BrakePad` is described by a `Namespace`. |
-| `BrakeHose` | `Namespace` | A `BrakeHose` is described by a `Namespace`. |
-| `BrakeCalipher` | `Namespace` | A `BrakeCalipher` is described by a `Namespace`. |
-| `ABSSensor` | `Namespace` | A`ABSSensor` is described by a `Namespace`. |
+| `Brakesystem` | `Model` | As all components of a brake system are contained in a `BrakeSystem`, all elements in the CAD drawing are contained in the `Model`.  See [here](#brakesysteand-cad::model). |
+| `BrakeComponent` | `Namespace` | Each `Namespace` and its attributes describe one `BrakeComponent`. See [here](#brakecomponent-and-cad::namespace) for the semantic overlap for all `BrakeComponents`.  |
+| `BrakeDisk` | `Namespace` | As `Namespace` cannot be refined further, a `BrakeDisk` is described by a `Namespace`. See [here](#brakedisk-and-cad::namespace) |
+| `BrakePad` | `Namespace` | A `BrakePad` is described by a `Namespace`. See [here](#brakepad-and-cad::namespace). |
+| `BrakeHose` | `Namespace` | A `BrakeHose` is described by a `Namespace`. See [here](#brakehose-and-cad::namespace). |
+| `BrakeCalipher` | `Namespace` | A `BrakeCalipher` is described by a `Namespace`. See [here](#brakecalipher-and-cad::namespace). |
+| `ABSSensor` | `Namespace` | A`ABSSensor` is described by a `Namespace`. See [here](#abssensor-and-cad::namespace). |
 | `EAttributes` of `BrakeComponents` with `EInt` attribute type | `NumericParameter` | Instead of adding metaattributes to `Namespaces` in the CAD metamodel, we add `Parameters` to the CAD models. See [here](#overlaps-between-cadparameters-and-brakecomponents-attributes) |
 | `EAttributes` of `BrakeComponents` with `EInt` attribute type | `StringParameter` | Instead of adding metaattributes to `Namespaces` in the CAD metamodel, we add `Parameters` to the CAD models. |
 | `EAttributes` of `BrakeComponents` with `EBoolean` attribute type | `BooleanParameter` | Instead of adding metaattributes to `Namespaces` in the CAD metamodel, we add `Parameters` to the CAD models. |
