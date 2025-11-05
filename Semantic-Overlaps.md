@@ -42,5 +42,5 @@ There is a 1-to-1 correspondence between `Brakesystem`s and CAD `Model`s.
 
 ### BrakeComponent and CAD::Namespaces
 
-There is a 1-to-1 correspondence between each `BrakeComponent` and CAD `Namespace`.
-
+- There is a 1-to-1 correspondence between each `BrakeComponent` and CAD `Namespace`.
+- `BrakeComponent.id == Namespace.id`.
