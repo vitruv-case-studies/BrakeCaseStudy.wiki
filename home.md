@@ -30,6 +30,11 @@ Using these mechanisms, results in EAnnotations being generated automatically, w
    ![image](uploads/318133ea125d740912cb62b38c195094/image.png)
 
 ## How to document Semantic Overlap in Natural Language
+| Metamodel1 Artefact + Referenz| Metamodel2 Artefact + Referenz| Description |
+| ------ | ------ | ------ |
+| UML.class | Java.class  | A java class represents the implementation of the UML class       |  
+
+
 
 ## How to document the Consistency Perservation Rules
 
