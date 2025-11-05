@@ -4,6 +4,7 @@ title: Semantic Overlaps Brake System/CAD
 
 
 
+
 On this page, we describe semantic overlaps between the brake system product specification metamodel, and the CAD metamodel.
 
 The overlaps described here are derived from analyzing the [Brake System repository](https://github.com/Yabbies/BrakesystemCaseStudy.git).
@@ -12,7 +13,7 @@ The overlaps described here are derived from analyzing the [Brake System reposit
 
 | `Brakesystem` Metaelement | `CAD` Metaelement | Description |
 |---------------------------|-------------------|-------------|
-| `Brakesystem` | `Model` | As all components of a brake system are contained in a `BrakeSystem`, all elements in the CAD drawing are contained in the `Model`.  See [here](#brakesysteand-cadmodel). |
+| `Brakesystem` | [`Model`](https://gitlab.kit.edu/kit/sfb1608/case-studies/brake-case-study/-/wikis/CAD-Meta-model#cad-model) | As all components of a brake system are contained in a `BrakeSystem`, all elements in the CAD drawing are contained in the `Model`.  See [here](#brakesysteand-cadmodel). |
 | `BrakeComponent` | `Namespace` | Each `Namespace` and its attributes describe one `BrakeComponent`. See [here](#brakecomponent-and-cadnamespace) for the semantic overlap for all `BrakeComponents`.  |
 | `BrakeDisk` | `Namespace` | As `Namespace` cannot be refined further, a `BrakeDisk` is described by a `Namespace`. See [here](#brakedisk-and-cadnamespace) |
 | `BrakePad` | `Namespace` | A `BrakePad` is described by a `Namespace`. See [here](#brakepad-and-cadnamespace). |
