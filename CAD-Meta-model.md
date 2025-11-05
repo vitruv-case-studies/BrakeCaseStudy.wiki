@@ -1,3 +1,3 @@
-# Components
+# Meta-model elements
 
-## BrakeComponent
+## CAD Model
