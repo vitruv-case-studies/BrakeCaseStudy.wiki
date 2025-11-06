@@ -31,7 +31,7 @@ Using these mechanisms, results in EAnnotations being generated automatically, w
 
 ### How to generate the README for the documented ecore file.
 
-TODO
+Use the following [script](https://github.com/FabianEger/EcoreFileDocu2MarkdownDocu)
 
 ## How to document Semantic Overlap in Natural Language
 
