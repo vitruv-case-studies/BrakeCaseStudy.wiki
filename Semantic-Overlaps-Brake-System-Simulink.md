@@ -1,6 +1,7 @@
 ---
 title: 'Semantic Overlaps: Brake System - Simulink'
 ---
+
 On this page, we describe semantic overlaps between the brake system product specification metamodel, and the SimuLink metamodel.
 
 The overlaps described here are derived from analyzing the [Brake System repository](https://github.com/Yabbies/BrakesystemCaseStudy.git), and the [SimuLink metamodel developed for VIATRA](https://github.com/viatra/massif/tree/master/plugins/hu.bme.mit.massif.simulink/model).
@@ -67,7 +68,7 @@ For example, an `ABSSensor` can correspond to a `Block`, but also to a `Subsyste
 | fittingPosition | Parameter('string', 'Fitting Position') |
 
 
-## `BrakeDisk` and `Block`.
+## `BrakeDisk` and `Block`
 
 - A `BrakeDisk` `bd` corresponds to a block `bdBlock`.
 - The `EAttributes` defined for `bd` correspond to `Parameters` contained by `bdBlock`:
@@ -132,3 +133,4 @@ For example, an `ABSSensor` can correspond to a `Block`, but also to a `Subsyste
 | numberOfPins | Parameter(`int32`, "Number of Pins") |
 | lengthInMM | Parameter(`int32`, "Length") |
 
+- If a `Block` corresponding to an `ABSSensor` is created, said block could also have an `OutPort` that represents the output of the `ABSSensor`, but this is not required.
