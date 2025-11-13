@@ -1,3 +1,6 @@
+---
+title: 'Semantic Overlaps: Brake System - Simulink'
+---
 On this page, we describe semantic overlaps between the brake system product specification metamodel, and the SimuLink metamodel.
 
 The overlaps described here are derived from analyzing the [Brake System repository](https://github.com/Yabbies/BrakesystemCaseStudy.git), and the [SimuLink metamodel developed for VIATRA](https://github.com/viatra/massif/tree/master/plugins/hu.bme.mit.massif.simulink/model).
@@ -103,3 +106,29 @@ For example, an `ABSSensor` can correspond to a `Block`, but also to a `Subsyste
 | widthInMM |  Parameter(`int32`, "Width") |
 | thicknessInMM |  Parameter(`int32`, "Thickness") |
 | wearWarning |  Parameter(`int32`, "Wear Warning") |
+
+
+## `BrakeHose` and `Block`
+
+- A `BrakeHose` `bHose` corresponds to a `Block` `blockBHose`.
+- The `EAttributes` defined for `bHose` correspond to `Parameters` contained by `blockBHose`:
+
+
+| `BrakeHose` | `Simulink::Parameter` (Type, Name) |
+|-------------|-----------------------------------------|
+| threadSize1 | Parameter(`string`, "Thread 1", Unit.MM) |
+| threadSize2 | Parameter(`string`, "Thread 2", Unit.MM) |
+| lengthInMM | NumericParameter("Length", Unit.MM) |
+
+## `ABSSensor` and `Block`
+
+- An `ABSSensor` `sensor` corresponds to a `Block` `blockSensor`.
+- The `EAttributes` defined for `sensor` correspond to `Parameters` contained by `blockSensor`:
+
+| `ABSSensor` | `Simulink::Parameter` (Type, Name) |
+|-------------|-----------------------------------------|
+| sensorType | Parameter(`string`, "Sensor Type") |
+| fittingDepth | Parameter(`int32`, "Fitting Depth") |
+| numberOfPins | Parameter(`int32`, "Number of Pins") |
+| lengthInMM | Parameter(`int32`, "Length") |
+
