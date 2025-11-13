@@ -14,3 +14,36 @@ The overlaps described here are derived from analyzing the [Brake System reposit
 | `BrakeCaliper` | `Subsystem` | Since a `BrakeCaliper` contains `BrakePads`, it should correspond to a `Subsystem`. |
 | `ABSSensor` | `Block` | A `ABSSensor`is described by a `Block.` |
 | `EAttributes` of `BrakeComponents`  | `Parameter` | Instead of adding metaattributes to `Blocks` in the Simulink metamodel, we add `Parameters` to the Simulink models. |
+| `EAttributes` of `BrakeComponents`  | `Parameter` | Instead of adding metaattributes to `Blocks` in the Simulink metamodel, we add `Parameters` to the Simulink models. |
+
+## Overlaps between `CAD::Parameters` and `BrakeComponents` attributes
+
+Each (meta)attribute of a `BrakeSystem::BrakeComponent` maps to a `Simulink::Parameter` by applying the following schema:
+
+### 1. Typing
+
+Depending on the `eAttributeType` of an `EAttribute` in a `BrakeComponent`, we can determine the appropriate `type`:
+
+| `eAttributeType` | `type` |
+|------------------|-------------|
+| `EString` | `string` |
+| `EInt` | `int32` |
+| `EBoolean` | `boolean` |
+
+### 2. Names
+
+The name of a Simulink `parameter` is derived from the `name` of the `EAttribute`.
+Remove `in(Unit)` suffixes for `EAttributes` with `EInt` attribute type, if they have them.
+
+In contrast, we get the `name` of each `EAttribute` from a `Parameter`.
+When `Parameter` has `int32` as type, append `in` and the `unit` name.
+
+### 3. Values
+
+- The `value` of a `Parameter` is the string representation of the value for an `EAttribute`.
+- The value of an `EAttribute` is the converted `value` of a `Parameter.
+
+### `Brakesystem` and `SimulinkModel`
+
+- There is a 1-to-1 mapping between a `Brakesystem` and `SimulinkModel`.
+- `Brakesystem.instanceName == SimulinkModel.name`.
