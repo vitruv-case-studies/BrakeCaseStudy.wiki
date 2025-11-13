@@ -43,7 +43,16 @@ When `Parameter` has `int32` as type, append `in` and the `unit` name.
 - The `value` of a `Parameter` is the string representation of the value for an `EAttribute`.
 - The value of an `EAttribute` is the converted `value` of a `Parameter.
 
-### `Brakesystem` and `SimulinkModel`
+## `Brakesystem` and `SimulinkModel`
 
 - There is a 1-to-1 mapping between a `Brakesystem` and `SimulinkModel`.
 - `Brakesystem.instanceName == SimulinkModel.name`.
+
+## `BrakeComponent` and `Block`
+
+- A `BrakeComponent` can correspond a single `Block` in `Simulink`, or a `Subsystem` that contains other `Blocks`.
+    + Whether a `Block` or `Subsystem` is chosen, normally depends on the simulation engineer.
+For example, an `ABSSensor` can correspond to a `Block`, but also to a `Subsystem`, if it should contain other `Blocks`, e.g. for its subcomponents.
+    + For a `BrakeCaliper` `caliper`, we say that it must always correspond to a `Subsystem` `sys`, and the `BrakePads` of `caliper` must correspond to `Blocks` contained in `sys`.
+- `BrakeComponent.id == Block.name`.
+
