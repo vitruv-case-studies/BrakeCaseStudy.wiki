@@ -7,6 +7,11 @@
 
 # Documentation
 
+> ⚠️ **Note:** Only update the Wiki in the GitLab project
+
+> ⚠️ **Note:** If you updated the Wiki in the GitLab, run the following [script](https://github.com/FabianEger/GitlabToGithubWikiMirroring)
+
+
 ## How to document Meta-models?
 
 ### Documentation Template
