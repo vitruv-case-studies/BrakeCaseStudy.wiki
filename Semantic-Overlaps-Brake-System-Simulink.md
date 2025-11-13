@@ -14,7 +14,6 @@ The overlaps described here are derived from analyzing the [Brake System reposit
 | `BrakeCaliper` | `Subsystem` | Since a `BrakeCaliper` contains `BrakePads`, it should correspond to a `Subsystem`. |
 | `ABSSensor` | `Block` | A `ABSSensor`is described by a `Block.` |
 | `EAttributes` of `BrakeComponents`  | `Parameter` | Instead of adding metaattributes to `Blocks` in the Simulink metamodel, we add `Parameters` to the Simulink models. |
-| `EAttributes` of `BrakeComponents`  | `Parameter` | Instead of adding metaattributes to `Blocks` in the Simulink metamodel, we add `Parameters` to the Simulink models. |
 
 ## Overlaps between `CAD::Parameters` and `BrakeComponents` attributes
 
@@ -50,9 +49,32 @@ When `Parameter` has `int32` as type, append `in` and the `unit` name.
 
 ## `BrakeComponent` and `Block`
 
-- A `BrakeComponent` can correspond a single `Block` in `Simulink`, or a `Subsystem` that contains other `Blocks`.
+- A `BrakeComponent` `component` can correspond a single `Block` in `Simulink`, or a `Subsystem` that contains other `Blocks`.
     + Whether a `Block` or `Subsystem` is chosen, normally depends on the simulation engineer.
 For example, an `ABSSensor` can correspond to a `Block`, but also to a `Subsystem`, if it should contain other `Blocks`, e.g. for its subcomponents.
     + For a `BrakeCaliper` `caliper`, we say that it must always correspond to a `Subsystem` `sys`, and the `BrakePads` of `caliper` must correspond to `Blocks` contained in `sys`.
 - `BrakeComponent.id == Block.name`.
+- The `EAttributes` defined for `component` correspond to `Parameters` contained by `block`:
 
+| `BrakeComponent` | `Simulink::Parameter` (Type, Name) |
+|------------------|-----------------------------------------|
+| specificationType | Parameter('string', 'Specification Type') |
+| OEM_number | Parameter('string', 'OEM Number') |
+| fittingPosition | Parameter('string', 'Fitting Position') |
+
+
+## `BrakeDisk` and `Block`.
+
+- A `BrakeDisk` `bd` corresponds to a block `bdBlock`.
+- The `EAttributes` defined for `bd` correspond to `Parameters` contained by `bdBlock`:
+
+| `BrakeDisk` | `CAD::Parameter` (Type, Name\[, Unit\]) |
+|-------------|-----------------------------------------|
+| diameterInMM | Parameter(`int32` "Diameter", Unit.MM) |
+| centeringDiameterInMM | Parameter(`int32`, "Centering Parameter") |
+| rimHoleNumber | Parameter(`int32`, "Rim Hole Number") |
+| holeArrangementNumber | Parameter(`int32`, "Hole Arrangement Number") |
+| boltHoleCircleInMM | Parameter(`int32`, "Bolt Hole Circle") |
+| brakeDiskThicknessInMM | Parameter(`int32`, "Brake Disk Thickness") |
+| mimimumThicknessInMM | Parameter(`int32`, "Minimum Thickness") |
+| ventillated | Parameter('boolean', "Ventillated") |
