@@ -39,7 +39,7 @@ Use the following [script](https://github.com/FabianEger/EcoreFileDocu2MarkdownD
 | ------ | ------ | ------ |
 | UML.class | Java.class  | A java class represents the implementation of the UML class       |  
 
-For reference also check [here](https://gitlab.kit.edu/kit/sfb1608/case-studies/brake-case-study/-/wikis/Semantic-Overlaps-Brake-System-CAD)
+For reference also check [here](../Semantic-Overlaps-Brake-System-CAD)
 
 
 ## How to document the Reactions
