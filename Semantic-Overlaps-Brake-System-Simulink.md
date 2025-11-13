@@ -53,6 +53,7 @@ When `Parameter` has `int32` as type, append `in` and the `unit` name.
     + Whether a `Block` or `Subsystem` is chosen, normally depends on the simulation engineer.
 For example, an `ABSSensor` can correspond to a `Block`, but also to a `Subsystem`, if it should contain other `Blocks`, e.g. for its subcomponents.
     + For a `BrakeCaliper` `caliper`, we say that it must always correspond to a `Subsystem` `sys`, and the `BrakePads` of `caliper` must correspond to `Blocks` contained in `sys`.
+    + By default, we assume that `component` corresponds to a single `Block`.
 - `BrakeComponent.id == Block.name`.
 - The `EAttributes` defined for `component` correspond to `Parameters` contained by `block`:
 
@@ -68,9 +69,9 @@ For example, an `ABSSensor` can correspond to a `Block`, but also to a `Subsyste
 - A `BrakeDisk` `bd` corresponds to a block `bdBlock`.
 - The `EAttributes` defined for `bd` correspond to `Parameters` contained by `bdBlock`:
 
-| `BrakeDisk` | `CAD::Parameter` (Type, Name\[, Unit\]) |
+| `BrakeDisk` | `Simulink::Parameter` (Type, Name)|
 |-------------|-----------------------------------------|
-| diameterInMM | Parameter(`int32` "Diameter", Unit.MM) |
+| diameterInMM | Parameter(`int32`, "Diameter") |
 | centeringDiameterInMM | Parameter(`int32`, "Centering Parameter") |
 | rimHoleNumber | Parameter(`int32`, "Rim Hole Number") |
 | holeArrangementNumber | Parameter(`int32`, "Hole Arrangement Number") |
@@ -78,3 +79,27 @@ For example, an `ABSSensor` can correspond to a `Block`, but also to a `Subsyste
 | brakeDiskThicknessInMM | Parameter(`int32`, "Brake Disk Thickness") |
 | mimimumThicknessInMM | Parameter(`int32`, "Minimum Thickness") |
 | ventillated | Parameter('boolean', "Ventillated") |
+
+## `BrakeCaliper` and `Subsystem`
+
+- A `BrakeCaliper` `bc` corresponds to a `Subsystem` `sysBC`.
+- The `EAttributes` defined for `bc` correspond to `Parameters` contained by `sysBC`:
+
+| `BrakeCalipher` | `Simulink::Parameter` (Type, Name) |
+|-----------------|-----------------------------------------|
+| pistionDiameterInMM | Parameter(`int32`, "Piston Diameter") |
+| brakeDiskThicknessInMM | Parameter(`int32`, "Brake Disk Thickness") |
+
+
+## `BrakePad` and `Block`
+
+- A `BrakePad` `bPad` corresponds to a `Block` `blockBPad`.
+- The `EAttributes` defined for `bPad` correspond to `Parameters` contained by `blockBPad`:
+
+
+| `BrakePad` | `Simulink::Parameter` (Type, Name) |
+|------------|-----------------------------------------|
+| heightInMM |  Parameter(`int32`, "Height") |
+| widthInMM |  Parameter(`int32`, "Width") |
+| thicknessInMM |  Parameter(`int32`, "Thickness") |
+| wearWarning |  Parameter(`int32`, "Wear Warning") |
