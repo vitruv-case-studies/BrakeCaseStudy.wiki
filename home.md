@@ -1,5 +1,5 @@
 # Case Studies
-1. %"Version 1": Meta-models: CAD, Brake Specification ([WikiPage](https://gitlab.kit.edu/kit/sfb1608/case-studies/brake-case-study/-/wikis/Version-1))
+1. %"Version 1": Meta-models: CAD, Brake Specification ([WikiPage](../Version-1))
 2. %"Version 2": Meta-models: CAD, Brake Specification,SimuLink 
 3. %"Version 3": Meta-models: CAD, Brake Specification, SimuLink, AutoSAR 
 4. Tbd.
