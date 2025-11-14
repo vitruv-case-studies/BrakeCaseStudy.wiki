@@ -1,6 +1,6 @@
 # Case Studies
 1. %"Version 1": Meta-models: CAD, Brake Specification ([WikiPage](../Version-1))
-2. %"Version 2": Meta-models: CAD, Brake Specification,SimuLink 
+2. %"Version 2": Meta-models: CAD, Brake Specification,SimuLink ([WikiPage](../Version-2))
 3. %"Version 3": Meta-models: CAD, Brake Specification, SimuLink, AutoSAR 
 4. Tbd.
 
