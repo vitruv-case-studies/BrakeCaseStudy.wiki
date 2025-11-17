@@ -7,7 +7,7 @@ The overlaps described here are derived from analyzing the [Brake System reposit
 | `CAD` Metaelement | `Simulink` Metaelement | Description |
 |---------------------------|------------------------|-------------|
 | `CAD::Model` | `SimulinkModel` | As all components of a brake system are contained in a `BrakeSystem`, all elements in the CAD drawing are contained in the Simulink`Model`. |
-| `CAD::NameSpace` | `Block` or`Subsystem` | A `Namespace` describes a `Block`. Alternatively, a `Subsystem`, which contains multiple `Blocks`, can be used to describe composite `BrakeComponents`. See [here](#brakecomponent-and-block). |
+| `CAD::NameSpace` | `Block` or`Subsystem` | A `Namespace` describes a `Block`. Alternatively, a `Subsystem`, which contains multiple `Blocks`, can be used to describe composite `BrakeComponents`.|
 | `CAD:Parameter` | `SimuLink::Parameter` | |
 
 
