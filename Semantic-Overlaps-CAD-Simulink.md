@@ -29,10 +29,6 @@ Depending on the Parameter type in a `CAD::Namespace`, we can determine the appr
 The name of a CAD `parameter` is the `name` of an `SimuLink::Parameter`
 
 
-### 3. Unit (NumberParameter)
-
-The `unit` of a `NumberParameter` is derived from the `in(Unit)` suffix of the name of an `EAttribute`, and vice versa.
-
-### 4. Values
+### 3. Values
 
 The `value` of a `CAD::Parameter` is the value of a `SimuLink::Parameter`, and vice versa.
