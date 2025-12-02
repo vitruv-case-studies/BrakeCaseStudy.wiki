@@ -16,12 +16,12 @@ Each Parameter of a `CAD::Namespace` maps to a  Parameter of `SimuLink::Block` b
 
 ### 1. Typing
 
-Depending on the Parameter type in a `CAD::Namespace`, we can determine the appropriate `SimuLink::Parameter`:
+Depending on the Parameter type in a `CAD::Namespace`, we can determine the appropriate `SimuLink::Parameter` type:
 
 | `CAD::Parameter` | `SimuLink::Parameter` |
 |------------------|-------------|
 | `StringParameter` | `string` |
-| `NumericParameter` | `int32` |
+| `NumericParameter` | `double`, `single`, `half`, `uint8`, `int8`, `uint16`, `int16`, `uint32`, `int32`, `uint64`, `int64` |
 | `BooleanParameter` | `boolean` |
 
 ### 2. Names
