@@ -10,4 +10,29 @@ The overlaps described here are derived from analyzing the [Brake System reposit
 | `CAD::NameSpace` | `Block` or`Subsystem` | A `Namespace` describes a `Block`. Alternatively, a `Subsystem`, which contains multiple `Blocks`, can be used to describe composite `BrakeComponents`.|
 | `CAD:Parameter` | `SimuLink::Parameter` | A `CAD:Parameter` maps to a `SimuLink:Parameter`|
 
+## Overlaps between CAD::Parameters and SimuLink::Parameter
 
+Each Parameter of a `CAD::Namespace` maps to a  Parameter of `SimuLink::Block` by applying the following schema:
+
+### 1. Typing
+
+Depending on the Parameter type in a `CAD::Namespace`, we can determine the appropriate `SimuLink::Parameter`:
+
+| `CAD::Parameter` | `SimuLink::Parameter` |
+|------------------|-------------|
+| `StringParameter` | `string` |
+| `NumericParameter` | `int32` |
+| `BooleanParameter` | `boolean` |
+
+### 2. Names
+
+The name of a CAD `parameter` is the `name` of an `SimuLink::Parameter`
+
+
+### 3. Unit (NumberParameter)
+
+The `unit` of a `NumberParameter` is derived from the `in(Unit)` suffix of the name of an `EAttribute`, and vice versa.
+
+### 4. Values
+
+The `value` of a `CAD::Parameter` is the value of a `SimuLink::Parameter`, and vice versa.
