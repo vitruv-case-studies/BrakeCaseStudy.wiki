@@ -1,4 +1,4 @@
-On this page, we describe semantic overlaps between the [CAD metamodel](../CAD-Meta-model), and the [SimuLink metamodel](../SimuLink-Metamodel-Documentation).
+On this page, we describe semantic overlaps between the [CAD metamodel](CAD-Meta-model), and the [SimuLink metamodel](SimuLink-Metamodel-Documentation).
 
 The overlaps described here are derived from analyzing the [Brake System repository](https://github.com/Yabbies/BrakesystemCaseStudy.git), and the [SimuLink metamodel developed for VIATRA](https://github.com/viatra/massif/tree/master/plugins/hu.bme.mit.massif.simulink/model).
 

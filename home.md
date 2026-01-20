@@ -1,7 +1,7 @@
 # Case Studies
-1. %"Version 1": Meta-models: CAD, Brake Specification ([WikiPage](../Version-1))
-2. %"Version 2": Meta-models: CAD, Brake Specification,SimuLink ([WikiPage](../Version-2))
-3. %"Version 3": Meta-models: CAD, Brake Specification, SimuLink, AutoSAR ([WikiPage](../Version-3))
+1. %"Version 1": Meta-models: CAD, Brake Specification ([WikiPage](Version-1))
+2. %"Version 2": Meta-models: CAD, Brake Specification,SimuLink ([WikiPage](Version-2))
+3. %"Version 3": Meta-models: CAD, Brake Specification, SimuLink, AutoSAR ([WikiPage](Version-3))
 4. Tbd.
 
 
@@ -44,7 +44,7 @@ Use the following [script](https://github.com/FabianEger/EcoreFileDocu2MarkdownD
 | ------ | ------ | ------ |
 | UML.class | Java.class  | A java class represents the implementation of the UML class       |  
 
-For reference also check [here](../Semantic-Overlaps-Brake-System-CAD)
+For reference also check [here](Semantic-Overlaps-Brake-System-CAD)
 
 
 ## How to document the Reactions
